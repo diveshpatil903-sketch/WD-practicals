@@ -1,0 +1,593 @@
+PRACTICAL NO :- 01
+<!DOCTYPE html>
+<html>
+<head>
+<title>Personal Details</title>
+<style>
+body{font-family:Arial;background:#f0f8ff;padding:20px;}
+h1{color:#2c3e50;}
+ul{color:#444;}
+</style>
+</head>
+<body>
+<h1>Personal Details</h1>
+<p>
+<strong>Name:</strong> <u>Divesh Patil</u>
+</p>
+<p>
+<strong>Address:</strong>
+<br>
+123 Main Street
+<br>Anytown, ST 12345
+</p>
+<p>
+<strong>Occupation:</strong> <em>Software Developer</em>
+</p>
+<p>
+<strong>Hobbies:</strong>
+<ul>
+<li>Reading</li>
+<li>Coding</li>
+<li>Playing outdoor games</li>
+</ul>
+</p>
+<p>
+<strong>Contact:</strong>
+<br>
+<abbr title="Phone Number">Phone Number :</abbr> 9175718816
+<br>
+<abbr title="Email Address">Email Address :</abbr>
+<a href="mailto:john.doe@example.com">divesh.patil033@gmail.com</a>
+</p>
+</body>
+</html>
+
+
+
+PRACTICAL NO :- 02
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Cricket</title>
+</head>
+<body>
+<h1>Player Information</h1>
+<a href="https://www.iplt20.com/">Visit Official IPL Website</a>
+<br><br>
+<img
+src="https://i.pinimg.com/736x/c6/15/56/c61556351c05bd3557ad
+3e694e6f525c.jpg" width ="300">
+<br>
+<br>
+<table border="2" cellpadding="10">
+<tr><th>Name</th>
+<th>Player Details</th>
+</tr>
+<tr>
+<th>Hardik</td>
+<td>
+<table border="1" cellpadding="10">
+<tr>
+<th>Number of matches played</th>
+<th>Total Runs Scored</th>
+<th>Number of Wickets</th>
+<th>50s</th>
+<th>100s</th>
+</tr>
+<tr>
+<td>100</td>
+<td>3589</td>
+<td>89</td>
+<td>25</td>
+<td>12</td></tr>
+</table>
+</td>
+</tr>
+</table>
+</body>
+</html
+
+
+PRACTICAL NO :- 03
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Form Example</title>
+<style>
+body{font-family:Arial;background:#f2f2f2;text-align:center}
+form{background:white;padding:20px;border-radius:10px;display:inline-block;box-
+shadow:0 0 10px gray}
+input[type="submit"]{background:#4CAF50;color:white;border:none;padding:8px
+15px;border-radius:5px}
+</style>
+</head>
+<body>
+<div id="formPage">
+<form onsubmit="submitForm(); return false;">
+<label>Name:</label><br>
+<input type="text" required><br><br>
+<label>Email:</label><br>
+<input type="email" required><br><br><label>Gender:</label><br>
+<input type="radio" name="gender" required> Male<br>
+<input type="radio" name="gender"> Female<br>
+<label>Date of Birth:</label><br>
+<input type="date" required><br><br>
+<input type="submit" value="Submit">
+</form>
+<p id="message"></p>
+</div>
+<div id="nextPage" style="display:none;">
+<h2>Welcome to the Next Page</h2>
+<p>Form submitted successfully.</p>
+</div>
+<script>
+function submitForm() {
+document.getElementById("message").innerText =
+"Form submitted successfully! Redirecting...";
+setTimeout(function () {document.getElementById("formPage").style.display = "none";
+document.getElementById("nextPage").style.display = "block";
+}, 2000); // 2 seconds delay
+}
+</script>
+</body>
+</html>
+
+
+PRACTICAL NO:- 04
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Styling Example</title>
+<link rel="stylesheet" href="style.css">
+<style>
+h2 {
+color: darkred;
+text-align: center;
+}
+.highlight {
+background-color: pink;
+font-weight: bold;
+}
+table {border-collapse: collapse; width: 60%; margin: auto;}
+th, td {border: 1px solid black; padding: 10px; text-align: center;}
+th {background-color: lightblue;}
+body {font-family: Arial; background-color: #f5f5f5;}
+</style>
+</head>
+<body>
+<h1 style="font-size: 40px;">Student Record Table</h1>
+<h2>INSEM MARKS</h2>
+<table><tr>
+<th>Name</th>
+<th>Roll No</th>
+<th>Marks</th>
+</tr>
+<tr>
+<td>Akshay</td>
+<td> 10</td>
+<td>85</td>
+</tr>
+<tr>
+<td>Rohit</td>
+<td>12</td>
+<td>78</td>
+</tr>
+<tr>
+<td>Hardik</td>
+<td>14</td>
+<td>92</td>
+</tr>
+</table>
+</body>
+</html>
+
+
+PRACTICAL NO :- 05
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simple Bootstrap Page</title>
+<meta name="viewport" content="width=device-width, initial-
+scale=1">
+<link
+href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/boots
+trap.min.css" rel="stylesheet">
+<style>
+body {
+background:
+url('https://t4.ftcdn.net/jpg/13/07/03/13/360_F_1307031398_qq8a3
+o4Kwp63gUacxKGdBf0K86Nv6UO1.jpg') no-repeat center
+center/cover;
+}
+</style>
+</head><body>
+<!-- Navbar -->
+<nav class="navbar navbar-dark bg-dark">
+<div class="container">
+<span class="navbar-brand">Divesh's Site</span>
+</div>
+</nav>
+<!-- Grid Section -->
+<div class="container my-5">
+<div class="row g-3">
+<div class="col-md-4">
+<div class="card p-3 text-center">
+<h5>Rohit</h5>
+<p>Opening Batsman</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card p-3 text-center">
+<h5>Virat</h5>
+<p>Middle order Batsman</p>
+</div>
+</div>
+<div class="col-md-4">
+<div class="card p-3 text-center">
+<h5>Hardik</h5>
+<p>Batting Allrounder</p>
+</div>
+</div>
+</div>
+</div>
+<script
+src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstra
+p.bundle.min.js"></script>
+</body>
+</html>
+
+
+PRACTICAL NO :- 06
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form with Password and Back</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+}
+.container {
+background-color: lightblue;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+width: 350px;
+text-align: center;
+transition: transform 0.3s ease;
+}
+.container:hover { transform: scale(1.05); }
+input, textarea {
+width: 100%;
+padding: 8px;
+margin: 8px 0;
+border-radius: 5px;
+border: 1px solid #ccc;
+box-sizing: border-box;
+}
+input:focus, textarea:focus {
+border-color: #007BFF;
+outline: none;
+}
+button {
+background-color: #007BFF;
+color: white;
+padding: 10px 15px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+margin-top: 10px;
+}
+button:hover {
+background-color: #0056b3;
+}
+.error {
+color: red;
+font-size: 14px;
+}
+.thankyou {
+display: none;
+}
+.highlight {
+font-weight: bold;
+color: #333;
+}
+#backButton {
+background-color: #6c757d;
+}
+#backButton:hover {
+background-color: #5a6268;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<!-- Form Section -->
+<form id="contactForm">
+<h2>Contact Form</h2>
+<label for="name">Name:</label>
+<input type="text" id="name" name="name" placeholder="Your name">
+<label for="email">Email:</label>
+<input type="text" id="email" name="email" placeholder="you@example.com">
+<label for="password">Password:</label>
+<input type="password" id="password" name="password" placeholder="Enter
+password">
+<label for="message">Message:</label>
+<textarea id="message" name="message" rows="4" placeholder="Your
+message"></textarea>
+<button type="submit">Submit</button>
+<p id="errorMsg" class="error"></p>
+</form>
+<!-- Thank You Section -->
+<div id="thankYou" class="thankyou">
+<h1>Thank You!</h1>
+<p>Hello, <span id="userName" class="highlight"></span>!</p>
+<p>We have received your message.</p>
+<p>We will contact you at <span id="userEmail" class="highlight"></span>.</p>
+<button id="backButton">Go Back</button>
+</div>
+</div>
+<script>
+const form = document.getElementById('contactForm');
+const errorMsg = document.getElementById('errorMsg');
+const thankYouSection = document.getElementById('thankYou');
+const backButton = document.getElementById('backButton');
+let formData = {}; // Store form data to restore if user goes back
+form.addEventListener('submit', function(e) {
+e.preventDefault();
+const name = document.getElementById('name').value.trim();
+const email = document.getElementById('email').value.trim();
+const password = document.getElementById('password').value.trim();
+const message = document.getElementById('message').value.trim();
+errorMsg.textContent = '';
+if (!name || !email || !password || !message) {
+errorMsg.textContent = 'Please fill out all fields.';
+return;
+}
+const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+if (!emailPattern.test(email)) {
+errorMsg.textContent = 'Please enter a valid email address.';
+return;
+}
+if (password.length < 6) {
+errorMsg.textContent = 'Password must be at least 6 characters long.';
+return;
+}
+// Store data
+formData = { name, email, password, message };
+// Show thank-you section
+form.style.display = 'none';
+thankYouSection.style.display = 'block';
+document.getElementById('userName').textContent = name;
+document.getElementById('userEmail').textContent = email;
+});
+// Go back to form
+backButton.addEventListener('click', function() {
+thankYouSection.style.display = 'none';
+form.style.display = 'block';
+errorMsg.textContent = '';
+// Restore previous input values
+document.getElementById('name').value = formData.name || '';
+document.getElementById('email').value = formData.email || '';
+document.getElementById('password').value = formData.password || '';
+document.getElementById('message').value = formData.message || '';
+});
+</script>
+</body>
+</html>
+
+
+PRACTICAL NO :- 07
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>DOM Dynamic Content Example</title>
+<style>
+body{
+font-family: Arial;
+text-align: center;
+margin-top: 100px;
+transition: background-color 0.2s;
+}
+#message{
+font-size: 24px;
+margin-bottom: 20px;
+}
+button{
+padding: 12px 28px;
+font-size: 18px;
+cursor: pointer;
+border: none;
+border-radius: 25px;
+background: linear-gradient(135deg, #6a11cb, #2575fc);
+color: white;
+font-weight: bold;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+transition: all 0.3s ease;
+}
+button:hover{
+transform: scale(1.1);
+box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+button:active{
+transform: scale(0.95);
+}
+</style>
+</head>
+<body>
+<h1> Ultimate Cricket Commentary | Feel Every Shot! </h1>
+<p id="message">Click the button to change content</p>
+<button onclick="changeContent()"> Click Me </button>
+<script>
+function changeContent(){
+let messages = [
+"What a shot! ",
+"That's a SIX! ",
+"Clean bowled! ",
+"Perfect cover drive! ",
+"Crowd is going wild! "
+];
+let colors = ["lightblue", "lightred", "lightyellow", "lightpink"];
+let randomIndex = Math.floor(Math.random() * messages.length);
+document.getElementById("message").textContent = messages[randomIndex];
+document.body.style.backgroundColor = colors[randomIndex];
+}
+</script>
+</body>
+</html>
+
+
+PRACTICAL NO :- 08
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simple Calculator</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg, #74ebd5, #9face6);
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+margin: 0;
+}
+.calculator {
+background: #fff;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+text-align: center;
+width: 280px;
+}
+h1 {
+margin-bottom: 15px;
+color: #333;
+}
+input {
+width: 90%;
+padding: 10px;
+margin: 8px 0;
+border: 1px solid #ddd;
+border-radius: 6px;
+font-size: 15px;
+}
+button {
+background: #4CAF50;
+color: white;
+padding: 10px;
+width: 95%;
+border: none;
+border-radius: 6px;
+font-size: 16px;
+cursor: pointer;
+transition: 0.3s;
+}
+button:hover {
+background: #45a049;
+}
+#result {
+display: block;
+margin-top: 15px;
+font-size: 18px;
+color: #2c3e50;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div class="calculator">
+<h1>Calculator</h1>
+<input type="number" id="num1" placeholder="First number">
+<input type="text" id="operator" placeholder="Operator (+, -, *, /)">
+<input type="number" id="num2" placeholder="Second number">
+<button onclick="calculate()">Calculate</button>
+<span id="result"></span>
+</div>
+<script>
+function add(a, b) { return a + b; }
+function subtract(a, b) { return a - b; }
+function multiply(a, b) { return a * b; }
+function divide(a, b) {
+if (b === 0) return "Error: Division by zero!";
+return a / b;
+}
+function calculator(num1, num2, operator) {
+switch(operator) {
+case '+': return add(num1, num2);
+case '-': return subtract(num1, num2);
+case '*': return multiply(num1, num2);
+case '/': return divide(num1, num2);
+default: return "Invalid operator!";
+}
+}
+function calculate() {
+let num1 = parseFloat(document.getElementById("num1").value);
+let num2 = parseFloat(document.getElementById("num2").value);
+let operator = document.getElementById("operator").value.trim();
+let result = calculator(num1, num2, operator);
+document.getElementById("result").textContent = result;
+}
+</script>
+</body>
+</html>
+
+
+
+PRACTICAL NO :- 09
+<?php
+date_default_timezone_set("Asia/Kolkata");
+$currentDateTime = date("Y-m-d H:i:s");
+echo "=================================\n";
+echo " Welcome User\n";
+echo "=================================\n";
+echo "Current Date and Time: " . $currentDateTime . "\n";
+?>
+
+
+PRACTICAL NO :- 11
+<?php
+$str = "Hello, Welcome to PHP Programming!";
+echo "Original String: $str <br><br>";
+echo "Length: " . strlen($str) . "<br>";
+echo "Uppercase: " . strtoupper($str) . "<br>";
+echo "Lowercase: " . strtolower($str) . "<br>";
+echo "Reversed: " . strrev($str) . "<br>";
+echo "Position of PHP: " . strpos($str, "PHP") . "<br>";
+echo "After Replace: " . str_replace("PHP", "Java", $str) . "<br>";
+echo "Substring: " . substr($str, 0, 5) . "<br>";
+$spaceStr = " Hello World ";
+echo "Trimmed String: " . trim($spaceStr) . "<br>";
+echo "Word Count: " . str_word_count($str) . "<br>";
+$str2 = "hello, welcome to php programming!";
+if(strcasecmp($str, $str2) == 0){
+echo "Strings are equal (case-insensitive)";
+}else{
+echo "Strings are not equal";
+}
+?>
+
+
+PRACTICAL NO :- 12<?php
+$numbers = array(45, 12, 78, 23, 56);
+echo "Original Numbers:\n";
+foreach ($numbers as $num) {
+echo $num . "\n";
+}
+sort($numbers);
+echo "\nSorted Numbers (Ascending):\n";
+foreach ($numbers as $num) {
+echo $num . "\n";
+}
+echo "\nLargest Number: " . max($numbers);
+echo "\nSmallest Number: " . min($numbers);
+?>
